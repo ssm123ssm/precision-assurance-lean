@@ -1,0 +1,23 @@
+{
+  "name": "AssuranceBound",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb"
+  },
+  "onCreateCommand": "bash .devcontainer/setup.sh",
+  "remoteEnv": {
+    "PATH": "${containerEnv:PATH}:/home/vscode/.elan/bin"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["leanprover.lean4"]
+    },
+    "codespaces": {
+      "openFiles": [
+        "AssuranceBound/Theorems.lean",
+        "AssuranceBound/Definitions.lean"
+      ]
+    }
+  }
+}
